@@ -1,5 +1,3 @@
-# List of Algorithms
-
 * [Algorithms from THE BOOK](https://bookstore.siam.org/ot168/bonus) by Kenneth Lange
 * [Computational Fluid Dynamics Course](https://github.com/surajp92/CFD_Julia)
 * Statistics [Stat]
